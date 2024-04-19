@@ -1,5 +1,5 @@
 # 🏠 [Home](https://github.com/zoepje/user-experience-enhanced-website/wiki)
-* 📌 [Inhoudsopgave]()
+* 📌 [Inhoudsopgave](https://github.com/zoepje/user-experience-enhanced-website/wiki)
 * ✔️ [Definitions of Done]()
 
 # ➰ Iteratie 1
