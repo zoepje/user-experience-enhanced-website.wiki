@@ -1,4 +1,4 @@
-# 🏠 [Home](https://github.com/zoepje//wiki)
+# 🏠 [Home](https://github.com/zoepje/user-experience-enhanced-website/wiki)
 * 📌 [Inhoudsopgave]()
 * ✔️ [Definitions of Done]()
 
