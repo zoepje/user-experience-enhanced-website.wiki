@@ -3,7 +3,7 @@
 * ✔️ [Definitions of Done](https://github.com/zoepje/user-experience-enhanced-website/wiki#definitions-of-done)
 
 # ➰ Iteratie 1
-*  🤔 [Analyseren]()
+*  🤔 [Analyseren](https://github.com/zoepje/user-experience-enhanced-website/wiki/1.-Analyseren#-iteratie-1)
 * ✍ [Ontwerpen]()
 *  🛠️ [Bouwen]()
 *  ⚙️ [Integreren]()
