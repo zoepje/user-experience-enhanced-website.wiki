@@ -4,7 +4,7 @@
 
 # ➰ Iteratie 1
 *  🤔 [Analyseren](https://github.com/zoepje/user-experience-enhanced-website/wiki/1.-Analyseren#-iteratie-1)
-* ✍ [Ontwerpen]()
+* ✍ [Ontwerpen](https://github.com/zoepje/user-experience-enhanced-website/wiki/2.-Ontwerpen#-iteratie-1)
 *  🛠️ [Bouwen]()
 *  ⚙️ [Integreren]()
 * 📊 [Testen]()
