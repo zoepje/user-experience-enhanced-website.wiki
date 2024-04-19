@@ -1,6 +1,6 @@
 # 🏠 [Home](https://github.com/zoepje/user-experience-enhanced-website/wiki)
-* 📌 [Inhoudsopgave](https://github.com/zoepje/user-experience-enhanced-website/wiki)
-* ✔️ [Definitions of Done]()
+* 📌 [Inhoudsopgave](https://github.com/zoepje/user-experience-enhanced-website/wiki#inhoudsopgave)
+* ✔️ [Definitions of Done](https://github.com/zoepje/user-experience-enhanced-website/wiki#definitionsofdone)
 
 # ➰ Iteratie 1
 *  🤔 [Analyseren]()
