@@ -11,5 +11,5 @@
 # ➰ Iteratie 2
 * ✍ [Ontwerpen](https://github.com/zoepje/user-experience-enhanced-website/wiki/2.-Ontwerpen#-iteratie-2)
 *  🛠️ [Bouwen](https://github.com/zoepje/user-experience-enhanced-website/wiki/3.-Bouwen#-iteratie-2)
-
+* 📊 [Testen](https://github.com/zoepje/user-experience-enhanced-website/wiki/5.-Testen#-iteratie-2)
 <!----- # ⏪ [Reflectie](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki/Reflectie) ---->
