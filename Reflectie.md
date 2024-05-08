@@ -1,0 +1,3 @@
+### 📅 08-05-2024
+We kregen feedback tijdens de Sprint review dat het duidelijk moet worden gemaakt dat je over de naam van de auteur kunt zweven voor meer informatie. Een suggestie was om bijvoorbeeld een (i) te gebruiken waarop je kunt klikken. Ook werd gevraagd naar de motivatie achter de animaties - probeer ze te gebruiken om aan te geven dat er meer informatie beschikbaar is om te lezen.
+Dark mode.
